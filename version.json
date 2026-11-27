@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "buildId": "20261127_sct_makro_v1",
+  "releaseDate": "2026-11-27",
+  "notes": "İlk sürüm: Yüksek hassasiyetli 1ms auto-clicker/tuş makrosu, Toggle/Hold, Jitter ve GitHub csc.exe öz-güncelleme.",
+  "hashes": {
+    "SCTMakro.cs": "f1d43c6b838b1d4ea72bd94aa9874941ecc18d4e4c00d06dc2e3c6e8094f0d67",
+    "app.manifest": "0be40585d561a54672e807558f4031485c060938db7609d0d8a0e1279cc9a976",
+    "assets/app.ico": "42c7bdef9ed7274d1bef050e729c77022fa9ac7f11c00e43ae49226799262bb7",
+    "assets/logo.png": "438c188697d721551e806e3bb78e4828c0b6f4a209f72d8c5becf82a45d42d3d"
+  }
+}

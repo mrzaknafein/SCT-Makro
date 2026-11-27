@@ -1,0 +1,15 @@
+# Compiled executables & local runtime state (NEVER upload .exe to GitHub)
+*.exe
+*.exe.old*
+*.pdb
+config.json
+
+# Local logo exploration renders & temporary files
+assets/logo_concepts/
+*.log
+*.tmp
+
+# Secrets (NEVER commit tokens)
+.env
+.env.*
+*token*
